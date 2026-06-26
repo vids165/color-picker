@@ -1,0 +1,39 @@
+.container{
+  min-height: 100vh;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  transition: 0.3s ease;
+  
+  }
+
+.color-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+
+  margin-bottom: 20px;
+
+  width: 250px;
+}
+
+h1{
+  margin-bottom: 20px;
+}
+
+p{
+  font-size: 24px;
+  font-weight: bold;
+}
+
+input[type="color"] {
+  width: 100px;
+  height: 50px;
+  border: none;
+  cursor: pointer;
+}
